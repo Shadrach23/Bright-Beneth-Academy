@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bright Benick Academy in Tarkwa — excellence in early years, primary and junior high education, with strong values, modern facilities and caring teachers." />
+  <title>Bright Benick Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:title" content="Bright Benick Academy - Inspiring Excellence" />
+  <meta property="og:description" content="Bright Benick Academy in Tarkwa — excellence in early years, primary and junior high education." />
+  <meta property="og:image" content="/assets/school-building.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "School",
+    "name": "Bright Benick Academy",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tarkwa",
+      "addressCountry": "GH"
+    },
+    "telephone": "+233241234567",
+    "url": "./index.html"
+  }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Header/Navbar -->
+  <!--#include file="components/header.html" -->
+  
+
+  <!-- Hero Section with Carousel -->
+  <section class="bg-gradient-to-br from-yellow-50 to-white py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row items-center gap-10">
+      <div class="md:w-1/2 mb-10 md:mb-0">
+  <h1 class="text-5xl md:text-6xl font-extrabold text-blue-800 mb-6 text-left leading-tight">Bright Benick Academy</h1>
+  <p class="mb-8 text-xl text-gray-700 text-left">Nurturing Bright Minds for a Brighter Future in Tarkwa, Ghana</p>
+        <div class="flex flex-col sm:flex-row gap-4 mb-8">
+          <a href="admissions.html" class="bg-yellow-500 hover:bg-yellow-600 text-white px-8 py-3 rounded-lg font-bold shadow transition">Enroll Now</a>
+          <a href="contact.html" class="bg-white border border-yellow-500 text-yellow-700 hover:bg-yellow-50 px-8 py-3 rounded-lg font-bold shadow transition">Contact Us</a>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mt-4">
+          <a href="academics.html" class="flex flex-col items-center bg-yellow-50 rounded-xl p-4 shadow hover:bg-yellow-100 transition" aria-label="Academics">
+            <span class="text-yellow-700 text-2xl mb-2">📚</span>
+            <span class="font-semibold text-yellow-900">Academics</span>
+          </a>
+          <a href="admissions.html" class="flex flex-col items-center bg-yellow-50 rounded-xl p-4 shadow hover:bg-yellow-100 transition" aria-label="Admissions">
+            <span class="text-yellow-700 text-2xl mb-2">📝</span>
+            <span class="font-semibold text-yellow-900">Admissions</span>
+          </a>
+          <a href="gallery.html" class="flex flex-col items-center bg-yellow-50 rounded-xl p-4 shadow hover:bg-yellow-100 transition" aria-label="Gallery">
+            <span class="text-yellow-700 text-2xl mb-2">🖼️</span>
+            <span class="font-semibold text-yellow-900">Gallery</span>
+          </a>
+          <a href="news-events.html" class="flex flex-col items-center bg-yellow-50 rounded-xl p-4 shadow hover:bg-yellow-100 transition" aria-label="News and Events">
+            <span class="text-yellow-700 text-2xl mb-2">📰</span>
+            <span class="font-semibold text-yellow-900">News & Events</span>
+          </a>
+        </div>
+      </div>
+      <div class="md:w-1/2 flex flex-col items-center">
+        <!-- Carousel -->
+        <div class="relative w-full max-w-md">
+          <div class="carousel-images">
+            <img src="/assets/school-building.jpg" alt="School Building" loading="lazy" class="carousel-img rounded-2xl shadow-2xl w-full border-4 border-yellow-100 block" style="display:block;" />
+            <img src="/assets/classroom.jpg" alt="Students" loading="lazy" class="carousel-img rounded-2xl shadow-2xl w-full border-4 border-yellow-100 hidden" />
+            <img src="/assets/graduation.jpg" alt="Graduation" loading="lazy" class="carousel-img rounded-2xl shadow-2xl w-full border-4 border-yellow-100 hidden" />
+            <img src="/assets/ict-lab.jpg" alt="Classrooms" loading="lazy" class="carousel-img rounded-2xl shadow-2xl w-full border-4 border-yellow-100 hidden" />
+          </div>
+          <button class="absolute left-0 top-1/2 -translate-y-1/2 bg-yellow-500 text-white rounded-full p-2 shadow hover:bg-yellow-600 transition" id="carousel-prev" aria-label="Previous">&#8592;</button>
+          <button class="absolute right-0 top-1/2 -translate-y-1/2 bg-yellow-500 text-white rounded-full p-2 shadow hover:bg-yellow-600 transition" id="carousel-next" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    // Simple JS for image carousel
+    const imgs = document.querySelectorAll('.carousel-img');
+    let idx = 0;
+    function showImg(i) {
+      imgs.forEach((img, j) => img.style.display = j === i ? 'block' : 'none');
+    }
+    document.getElementById('carousel-prev').onclick = () => {
+      idx = (idx - 1 + imgs.length) % imgs.length;
+      showImg(idx);
+    };
+    document.getElementById('carousel-next').onclick = () => {
+      idx = (idx + 1) % imgs.length;
+      showImg(idx);
+    };
+    setInterval(() => {
+      idx = (idx + 1) % imgs.length;
+      showImg(idx);
+    }, 4000);
+  </script>
+
+
+  <!-- Quick Info Cards -->
+  <section class="max-w-7xl mx-auto px-4 md:px-8 py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+    <div class="bg-yellow-50 rounded-2xl shadow-lg p-8 text-left border-t-4 border-yellow-500 flex flex-col items-start">
+      <span class="inline-block bg-yellow-100 text-yellow-700 rounded-full p-3 mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /></svg></span>
+  <h3 class="font-extrabold text-lg mb-2 text-blue-800">Academics</h3>
+  <p class="text-gray-700">Preschool, Primary, and JHS with a focus on excellence and holistic growth.</p>
+    </div>
+    <div class="bg-yellow-50 rounded-2xl shadow-lg p-8 text-left border-t-4 border-yellow-500 flex flex-col items-start">
+      <span class="inline-block bg-yellow-100 text-yellow-700 rounded-full p-3 mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" /></svg></span>
+  <h3 class="font-extrabold text-lg mb-2 text-blue-800">Admissions</h3>
+  <p class="text-gray-700">Open for 2025/2026. Visit our Admissions page to apply today!</p>
+    </div>
+    <div class="bg-yellow-50 rounded-2xl shadow-lg p-8 text-left border-t-4 border-yellow-500 flex flex-col items-start">
+      <span class="inline-block bg-yellow-100 text-yellow-700 rounded-full p-3 mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12,2 22,22 2,22" /></svg></span>
+  <h3 class="font-extrabold text-lg mb-2 text-blue-800">Gallery</h3>
+  <p class="text-gray-700">See our vibrant campus, students, and events in our photo gallery.</p>
+    </div>
+    <div class="bg-yellow-50 rounded-2xl shadow-lg p-8 text-left border-t-4 border-yellow-500 flex flex-col items-start">
+      <span class="inline-block bg-yellow-100 text-yellow-700 rounded-full p-3 mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20" /></svg></span>
+  <h3 class="font-extrabold text-lg mb-2 text-blue-800">Contact</h3>
+  <p class="text-gray-700">Tarkwa, Kwarekanano behind Ransbet Supermarket. +233 24 123 4567</p>
+    </div>
+  </section>
+
+
+  <!-- About Snapshot -->
+  <section class="max-w-7xl mx-auto px-4 md:px-8 py-16 flex flex-col md:flex-row items-center gap-10">
+    <div class="md:w-1/2 mb-10 md:mb-0">
+  <h2 class="text-3xl md:text-4xl font-extrabold mb-6 text-blue-800 text-left">Welcome to Bright Benick Academy</h2>
+  <p class="mb-8 text-gray-700 text-left">Bright Benick Academy is a warm, disciplined community where children are encouraged to learn, explore and lead. We combine strong academics with music, sports and character education.</p>
+    </div>
+    <div class="md:w-1/2 flex justify-center">
+  <img src="/assets/school-building.jpg" alt="Bright Benick Academy Building" loading="lazy" class="rounded-2xl shadow-2xl w-full max-w-md border-4 border-yellow-100" />
+    </div>
+  </section>
+
+  <!-- Testimonials Preview -->
+  <section class="max-w-7xl mx-auto px-4 md:px-8 py-12">
+    <h2 class="text-3xl font-extrabold mb-6 text-blue-800">Parent & Student Testimonials</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-xl p-6 shadow">
+        <p class="text-gray-700 italic">"Bright Benick Academy transformed my child's confidence and learning — supportive teachers and engaging lessons."</p>
+        <p class="mt-4 font-semibold text-yellow-800">— Mrs. Lydia Owusu, Parent</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow">
+        <p class="text-gray-700 italic">"The ICT and science clubs gave me practical skills and helped me win a regional science fair."</p>
+        <p class="mt-4 font-semibold text-yellow-800">— Isaac, Class of 2024</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow">
+        <p class="text-gray-700 italic">"Nurturing teachers and a safe environment — I recommend BBA to every parent."</p>
+        <p class="mt-4 font-semibold text-yellow-800">— Parent Testimonial</p>
+      </div>
+    </div>
+    <div class="mt-6">
+      <a href="testimonials.html" class="text-yellow-700 font-bold hover:underline">Read more testimonials</a> · <a href="prospectus.html" class="text-yellow-700 font-bold hover:underline">Download prospectus (PDF)</a>
+    </div>
+  </section>
+
+
+  <!-- Academic Levels -->
+  <section class="max-w-7xl mx-auto px-4 md:px-8 py-16">
+  <h2 class="text-2xl md:text-3xl font-extrabold mb-8 text-yellow-800 text-left">Our Academic Programs</h2>
+    <!--#include file="components/card-academics.html" -->
+  </section>
+
+  <!-- Achievements / BECE Highlights -->
+  <section class="max-w-7xl mx-auto px-4 md:px-8 py-12">
+    <div class="bg-white rounded-2xl shadow p-8">
+      <h3 class="text-2xl font-extrabold text-blue-800 mb-3">Academic Achievements</h3>
+      <p class="text-gray-700 mb-4">Bright Benick Academy students consistently achieve strong BECE results. In 2024 our cohort achieved an average pass rate above the district average, with students admitted to leading SHS in the region.</p>
+      <ul class="list-disc pl-6 text-gray-700">
+        <li>2024: 92% pass rate in core subjects</li>
+        <li>Top 5 students admitted to Tarkwa Senior High programs</li>
+      </ul>
+      <div class="mt-4">
+        <a href="staff.html" class="text-yellow-700 font-semibold hover:underline">Meet our faculty</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Gallery Preview -->
+  <section class="max-w-7xl mx-auto px-4 md:px-8 py-16">
+  <h2 class="text-2xl md:text-3xl font-extrabold mb-8 text-blue-800 text-left">Campus Life & Gallery</h2>
+    <!--#include file="components/gallery-grid.html" -->
+  </section>
+
+
+  <!-- Admissions CTA Strip -->
+  <section class="bg-gradient-to-r from-blue-700 to-blue-500 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+  <h2 class="text-2xl md:text-3xl font-extrabold mb-4 md:mb-0 text-left">Join our community — admissions open</h2>
+  <a href="admissions.html" class="bg-white text-blue-700 px-8 py-3 rounded-lg font-bold shadow hover:bg-blue-50 transition">Apply for Admission</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <!--#include file="components/footer.html" -->
+
+  <!-- Optional: replace_content.js for placeholder replacement -->
+  <script src="replace_content.js"></script>
+</body>
+</html>

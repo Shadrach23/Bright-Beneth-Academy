@@ -1,0 +1,53 @@
+<div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+  <div>
+  <img src="/assets/school-building.jpg" alt="School Building" class="rounded-2xl shadow-lg w-full aspect-[4/3] object-cover cursor-pointer gallery-img border-2 border-yellow-200 hover:scale-105 transition" data-img="1" />
+  <p class="text-left mt-2 text-yellow-900 font-medium">Main campus and administration building</p>
+  </div>
+  <div>
+  <img src="/assets/classroom.jpg" alt="Classroom learning" class="rounded-2xl shadow-lg w-full aspect-[4/3] object-cover cursor-pointer gallery-img border-2 border-yellow-200 hover:scale-105 transition" data-img="2" />
+  <p class="text-left mt-2 text-yellow-900 font-medium">Interactive classrooms with modern learning resources</p>
+  </div>
+  <div>
+  <img src="/assets/graduation.jpg" alt="Graduation ceremony" class="rounded-2xl shadow-lg w-full aspect-[4/3] object-cover cursor-pointer gallery-img border-2 border-yellow-200 hover:scale-105 transition" data-img="3" />
+  <p class="text-left mt-2 text-yellow-900 font-medium">Graduation — celebrating student achievement</p>
+  </div>
+  <div>
+  <img src="/assets/sports.jpg" alt="Sports and activities" class="rounded-2xl shadow-lg w-full aspect-[4/3] object-cover cursor-pointer gallery-img border-2 border-yellow-200 hover:scale-105 transition" data-img="4" />
+  <p class="text-left mt-2 text-yellow-900 font-medium">Sports day and inter-school competitions</p>
+  </div>
+  <div>
+  <img src="/assets/ict-lab.jpg" alt="ICT lab" class="rounded-2xl shadow-lg w-full aspect-[4/3] object-cover cursor-pointer gallery-img border-2 border-yellow-200 hover:scale-105 transition" data-img="5" />
+  <p class="text-left mt-2 text-yellow-900 font-medium">ICT lab — coding and digital skills</p>
+  </div>
+  <div>
+  <img src="/assets/cultural-event.jpg" alt="Cultural event" class="rounded-2xl shadow-lg w-full aspect-[4/3] object-cover cursor-pointer gallery-img border-2 border-yellow-200 hover:scale-105 transition" data-img="6" />
+  <p class="text-left mt-2 text-yellow-900 font-medium">Cultural performances and community engagement</p>
+  </div>
+</div>
+<!-- Modal for gallery images -->
+<div id="gallery-modal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50 hidden">
+  <div class="bg-white rounded-2xl shadow-2xl p-6 max-w-lg w-full relative border-t-4 border-yellow-400">
+  <button id="close-gallery-modal" class="absolute top-2 right-2 text-yellow-600 text-3xl font-bold">&times;</button>
+  <img id="gallery-modal-img" src="/assets/school-building.jpg" alt="Gallery image" class="w-full rounded-xl border-2 border-yellow-200" />
+  <p id="gallery-modal-caption" class="mt-4 text-left text-yellow-900 font-semibold">Bright Benick Academy — moments from campus life</p>
+  </div>
+</div>
+<script>
+// Minimal JS for gallery modal
+const galleryImgs = document.querySelectorAll('.gallery-img');
+const modal = document.getElementById('gallery-modal');
+const modalImg = document.getElementById('gallery-modal-img');
+const modalCaption = document.getElementById('gallery-modal-caption');
+const closeModal = document.getElementById('close-gallery-modal');
+galleryImgs.forEach(img => {
+  img.addEventListener('click', () => {
+    modal.classList.remove('hidden');
+    modalImg.src = img.src;
+    modalImg.alt = img.alt;
+    modalCaption.textContent = img.nextElementSibling.textContent;
+  });
+});
+closeModal.addEventListener('click', () => {
+  modal.classList.add('hidden');
+});
+</script>
